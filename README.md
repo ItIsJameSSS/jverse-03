@@ -25,4 +25,4 @@ https://raw.githubusercontent.com/ItIsJameSSS/jverse-03/refs/heads/main/tracks/<
 
 ---
 
-<p align="center"><i>JVerse · часть 03 из 23</i></p>
+<p align="center"><i>JVerse · часть 03 из 31</i></p>
